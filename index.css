@@ -1,0 +1,33 @@
+body{
+    height: 100vh;
+    font-size: 62.5%;
+}
+
+.btn {
+    width: 40%;
+    height: 100%;
+     border: 1px solid gray;
+     font-size: 30px;
+}
+
+.container{
+    border-radius: 10px;
+    width: 400px;
+    height: 500px;
+}
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+}
+
+.botones{
+    height: 20%;
+}
+
+
+.input{
+    font-size: 30px;
+}
